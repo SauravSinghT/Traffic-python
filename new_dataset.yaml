@@ -1,0 +1,9 @@
+names:
+- car
+- motorcycle
+- bus
+- truck
+- van
+nc: 5
+train: new_data/train/images
+val: data/val/images
